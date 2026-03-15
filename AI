@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Income Hub</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f8;color:#222}
+header{background:#0f172a;color:#fff;padding:40px 20px;text-align:center}
+header h1{margin:0;font-size:36px}
+header p{opacity:.9}
+.container{max-width:1100px;margin:auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 6px 14px rgba(0,0,0,0.08)}
+button{background:#111827;color:#fff;border:none;padding:12px 18px;border-radius:8px;cursor:pointer}
+button:hover{opacity:.9}
+.hero-btn{margin-top:15px;font-size:16px}
+.email-box{display:flex;gap:10px;margin-top:15px;flex-wrap:wrap}
+input{padding:12px;border-radius:8px;border:1px solid #ddd;flex:1}
+.section-title{text-align:center;margin:50px 0 20px 0}
+footer{text-align:center;padding:30px;color:#777}
+.badge{background:#e2e8f0;padding:4px 10px;border-radius:20px;font-size:12px;display:inline-block;margin-bottom:10px}
+</style>
+</head>
+<body><header>
+<h1>AI Income Hub</h1>
+<p>Belajar AI, download tools digital, dan bangun income online otomatis</p><div class="email-box">
+<input placeholder="Masukkan email untuk dapat 50 AI Prompts gratis">
+<button class="hero-btn" onclick="alert('Hubungkan ke Mailchimp / email marketing tool')">Dapatkan Gratis</button>
+</div></header><div class="container"><h2 class="section-title">Produk Digital</h2><div class="grid"><div class="card">
+<span class="badge">BEST SELLER</span>
+<h3>100 Prompt AI untuk Bisnis</h3>
+<p>Prompt siap pakai untuk marketing, ide konten, dan copywriting.</p>
+<button onclick="window.location.href='#'">Beli $19</button>
+</div><div class="card">
+<span class="badge">CREATOR KIT</span>
+<h3>Template Konten Viral</h3>
+<p>30 hari ide konten untuk TikTok, Reels, dan Shorts.</p>
+<button onclick="window.location.href='#'">Beli $15</button>
+</div><div class="card">
+<span class="badge">PRODUCTIVITY</span>
+<h3>Notion Productivity System</h3>
+<p>Template manajemen tugas, goal, dan habit tracker.</p>
+<button onclick="window.location.href='#'">Beli $12</button>
+</div><div class="card">
+<span class="badge">AI BUSINESS</span>
+<h3>AI Business Starter Kit</h3>
+<p>Panduan membuat bisnis online dengan AI.</p>
+<button onclick="window.location.href='#'">Beli $29</button>
+</div></div><h2 class="section-title">Tools AI Gratis</h2><div class="grid"><div class="card">
+<h3>AI Prompt Generator</h3>
+<p>Klik tombol untuk mendapatkan prompt AI baru.</p>
+<button onclick="generatePrompt()">Generate Prompt</button>
+<p id="promptBox" style="margin-top:10px;color:#444"></p>
+</div><div class="card">
+<h3>Ide Konten Viral</h3>
+<p>Dapatkan ide konten yang bisa kamu gunakan di TikTok.</p>
+<button onclick="generateContentIdea()">Generate Ide</button>
+<p id="ideaBox" style="margin-top:10px;color:#444"></p>
+</div></div><h2 class="section-title">Artikel AI & Bisnis Online</h2><div class="grid"><div class="card">
+<h3>10 Tools AI Gratis untuk Bisnis</h3>
+<p>Cara menggunakan AI untuk meningkatkan produktivitas bisnis online.</p>
+<button>Baca</button>
+</div><div class="card">
+<h3>Cara Menghasilkan Uang dari AI</h3>
+<p>Panduan pemula membangun income digital.</p>
+<button>Baca</button>
+</div><div class="card">
+<h3>Ide Bisnis Online Tanpa Modal</h3>
+<p>Strategi memulai bisnis digital dari nol.</p>
+<button>Baca</button>
+</div></div></div><footer>
+<p>© 2026 AI Income Hub</p>
+</footer><script>
+
+const prompts=[
+"Buat 10 ide bisnis online menggunakan AI",
+"Tulis caption Instagram yang menjual produk digital",
+"Buat skrip video TikTok promosi produk",
+"Buat ide konten viral untuk niche bisnis online"
+]
+
+function generatePrompt(){
+const random=prompts[Math.floor(Math.random()*prompts.length)]
+document.getElementById("promptBox").innerText=random
+}
+
+const ideas=[
+"3 AI tools gratis untuk bisnis",
+"Cara membuat uang dengan ChatGPT",
+"Ide bisnis online dari rumah",
+"Prompt AI yang bikin konten viral"
+]
+
+function generateContentIdea(){
+const random=ideas[Math.floor(Math.random()*ideas.length)]
+document.getElementById("ideaBox").innerText=random
+}
+
+</script></body>
+</html>
